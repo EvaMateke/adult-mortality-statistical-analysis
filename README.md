@@ -7,8 +7,8 @@ Exploratory and correlation analysis examining the relationship between **Adult 
 * **Trend & Outliers:** Higher adult mortality rates correspond to lower life expectancy, with an unusual high-mortality observation (> 500) near the far right of the distribution.
 
 ## Visualisations
-![Scatterplot created using R](r_scatterplot.png)
-![Scatterplot created using Microsoft Excel](excel_scatterplot.png)
+![Scatterplot created using R](r_scatterplot.png.png)
+![Scatterplot created using Microsoft Excel](excel_scatterplot.png.png)
 
 ## Files in This Repository
 * `adult_mortality_analysis.R` — R script generating the scatterplot, linear trend line, and Pearson correlation coefficient.
